@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.kilo/
+.venv/
+.env
+.DS_Store
+data/student_data.db
+data/processed/
+output/

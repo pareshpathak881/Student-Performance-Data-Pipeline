@@ -1,0 +1,8 @@
+student_id,name,age,gender,grade,course,gpa,attendance,state,admission_date
+1,Alice Johnson,20,Female,A,Data Science,3.8,94,California,2024-01-15
+2,Bob Smith,22,male,B,Computer Science,3.5,88,Texas,2024-02-09
+3,,19,Female,C,Math,3.2,91,Florida,2024-03-02
+4,Charlie Brown,25,Other,C++,Psychology,3.9,85,New York,invalid-date
+5,David Lee,17,Male,B,Physics,,92,Washington,2023-12-21
+6,Jane Doe,18,Female,A,Statistics,3.7,85,California,2024-01-02
+2,Bob Smith,22,male,B,Computer Science,3.5,88,Texas,2024-02-09
